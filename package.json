@@ -1,0 +1,27 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:search": "npx playwright test src/tests/search.spec.ts",
+    "test:cart": "npx playwright test src/tests/cart.spec.ts",
+    "test:checkout": "npx playwright test src/tests/checkout.spec.ts",
+    "test:order": "npx playwright test src/tests/order.spec.ts",
+    "test:navigation": "npx playwright test src/tests/navigation.spec.ts",
+    "test:e2e": "npx playwright test src/tests/e2e.spec.ts",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
